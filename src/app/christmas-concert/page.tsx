@@ -11,7 +11,7 @@ const DESCRIPTION =
   "Sing along carols with real candlelight, The Bradford Family singing and ringing handbells, and Christmas cookies. Sunday, December 20, 2026 at 6pm, Faith Community Church, St. Ann, MO. Free admission, everyone welcome.";
 const PAGE_URL = "https://www.fccstlouis.org/christmas-concert";
 const FLYER = "/flyers/christmas-concert-2026.jpg";
-const SHARE_IMAGE = "/flyers/christmas-concert-2026-share.jpg";
+const SHARE_IMAGE = "/flyers/christmas-concert-2026-share-v2.jpg";
 const LAST_DAY = "2026-12-20";
 
 export const metadata: Metadata = {
