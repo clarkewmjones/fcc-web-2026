@@ -14,12 +14,15 @@ type Hero = {
 
 // Optional banner shown above the hero until the end of `until` (YYYY-MM-DD, Central time), then it
 // disappears on its own. To retire it early or reuse the slot, edit/delete BANNER.
-import bannerImage from "@/assets/hero/2026-11-11-honoring-veterans.jpg";
+import bannerImage from "@/assets/hero/2026-12-20-christmas-concert.jpg";
 
-export const BANNER: { image: StaticImageData; alt: string; until: string } | null = {
+// `href` makes the banner clickable; `background` fills the sides on very wide screens.
+export const BANNER: { image: StaticImageData; alt: string; until: string; href?: string; background: string } | null = {
   image: bannerImage,
-  alt: "Honoring American Veterans — 11th day of the 11th month, with heartfelt gratitude. Faith Community Church, St. Ann, MO, www.fccstlouis.org",
-  until: "2026-11-12",
+  alt: "Community Candlelight Christmas Concert, 6pm Sunday, December 20, 2026. Sing along carols with real candlelight. The Bradford Family singing and ringing handbells. Christmas cookies. Faith Community Church.",
+  until: "2026-12-20",
+  href: "/christmas-concert",
+  background: "#242222",
 };
 
 function isActive(until: string) {

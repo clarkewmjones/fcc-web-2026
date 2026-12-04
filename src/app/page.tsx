@@ -70,14 +70,25 @@ export default function HomePage() {
       </div>
 
       {banner && (
-        <section className="bg-[#fcfaf6]">
-          <Image
-            src={banner.image}
-            alt={banner.alt}
-            priority
-            sizes="100vw"
-            className="mx-auto h-auto max-h-[80vh] w-full object-contain"
-          />
+        <section style={{ backgroundColor: banner.background }}>
+          {(() => {
+            const image = (
+              <Image
+                src={banner.image}
+                alt={banner.alt}
+                priority
+                sizes="100vw"
+                className="mx-auto h-auto max-h-[80vh] w-full object-contain"
+              />
+            );
+            return banner.href ? (
+              <Link href={banner.href} className="block">
+                {image}
+              </Link>
+            ) : (
+              image
+            );
+          })()}
         </section>
       )}
 
