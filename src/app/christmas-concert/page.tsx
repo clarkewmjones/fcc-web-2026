@@ -8,7 +8,7 @@ export const revalidate = 3600;
 const TITLE = "Community Candlelight Christmas Concert — Sunday, December 20 | Faith Community Church";
 const SHARE_TITLE = "Community Candlelight Christmas Concert — Sunday, Dec 20 at 6pm";
 const DESCRIPTION =
-  "Sing along carols with real candlelight, The Bradford Family singing and ringing handbells, and Christmas cookies. Sunday, December 20, 2026 at 6pm, Faith Community Church, St. Ann, MO.";
+  "Sing along carols with real candlelight, The Bradford Family singing and ringing handbells, and Christmas cookies. Sunday, December 20, 2026 at 6pm, Faith Community Church, St. Ann, MO. Free admission, everyone welcome.";
 const PAGE_URL = "https://www.fccstlouis.org/christmas-concert";
 const FLYER = "/flyers/christmas-concert-2026.jpg";
 const SHARE_IMAGE = "/flyers/christmas-concert-2026-share.jpg";
@@ -80,6 +80,11 @@ export default function ChristmasConcertPage() {
             <span className="text-fcc-blue">6:00 PM</span>
           </div>
 
+          <div className="mb-7 border-l-4 border-gold bg-warm-gray px-5 py-4">
+            <div className="font-montserrat text-lg font-extrabold tracking-[0.08em] text-navy">FREE ADMISSION</div>
+            <div className="font-work text-[15px] text-ink">Everyone is welcome. Bring your family and friends!</div>
+          </div>
+
           <div className="mb-7 bg-navy px-8 py-8">
             <div className="mb-3 font-work text-[11px] font-bold tracking-[0.2em] text-gold">WHERE</div>
             <div className="mb-3 font-playfair text-[22px] font-bold text-white">Faith Community Church</div>
@@ -105,7 +110,7 @@ export default function ChristmasConcertPage() {
             <ShareButtons
               url={PAGE_URL}
               title={SHARE_TITLE}
-              text="You're invited to the Community Candlelight Christmas Concert at Faith Community Church, Sunday, December 20 at 6pm. Carols by candlelight, The Bradford Family, and Christmas cookies!"
+              text="You're invited to the Community Candlelight Christmas Concert at Faith Community Church, Sunday, December 20 at 6pm. Carols by candlelight, The Bradford Family, and Christmas cookies! Free admission, everyone welcome."
               flyerHref={FLYER}
               flyerFilename="FCC-Christmas-Concert-2026.jpg"
             />

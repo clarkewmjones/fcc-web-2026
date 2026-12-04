@@ -188,7 +188,7 @@ export const ALL_EVENTS: ChurchEvent[] = [
     day: 20,
     dayEnd: null,
     title: "Community Candlelight Christmas Concert",
-    desc: "Sunday 6:00 PM · The Bradford Family\n\nSing along carols with real candlelight. The Bradford Family singing and ringing handbells. Christmas cookies!",
+    desc: "Sunday 6:00 PM · The Bradford Family · Free Admission\n\nSing along carols with real candlelight. The Bradford Family singing and ringing handbells. Christmas cookies! Everyone is welcome.",
     time: "Sunday · 6:00 PM",
     tag: "CHRISTMAS",
     href: "/christmas-concert",
