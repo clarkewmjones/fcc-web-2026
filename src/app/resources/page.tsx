@@ -7,6 +7,7 @@ export const metadata: Metadata = {
 };
 
 const BULLETINS = [
+  { date: "December 6, 2026", title: "Sunday Morning Bulletin", pdf: "/bulletins/2026-12-06-fccstl.pdf" },
   { date: "November 29, 2026", title: "Sunday Morning Bulletin", pdf: "/bulletins/2026-11-29-fccstl.pdf" },
   { date: "November 22, 2026", title: "Sunday Morning Bulletin", pdf: "/bulletins/2026-11-22-fccstl.pdf" },
   { date: "November 15, 2026", title: "Sunday Morning Bulletin", pdf: "/bulletins/2026-11-15-fccstl.pdf" },
