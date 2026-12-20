@@ -85,6 +85,19 @@ export default function ChristmasConcertPage() {
             <div className="font-work text-[15px] text-ink">Everyone is welcome. Bring your family and friends!</div>
           </div>
 
+          <div className="mb-7">
+            <div className="mb-2 font-work text-[11px] font-bold tracking-[0.2em] text-gold">WATCH THE INVITATION</div>
+            <video
+              controls
+              playsInline
+              preload="metadata"
+              poster="/videos/2026-12-20-candlelight-invitation.jpg"
+              className="aspect-[9/16] max-h-[70vh] w-[min(280px,100%)] bg-black shadow-lg"
+            >
+              <source src="/videos/2026-12-20-candlelight-invitation.mp4" type="video/mp4" />
+            </video>
+          </div>
+
           <div className="mb-7 bg-navy px-8 py-8">
             <div className="mb-3 font-work text-[11px] font-bold tracking-[0.2em] text-gold">WHERE</div>
             <div className="mb-3 font-playfair text-[22px] font-bold text-white">Faith Community Church</div>

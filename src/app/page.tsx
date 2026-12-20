@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { getUpcomingEvents, type ChurchEvent } from "@/lib/events";
-import { HERO, getActiveBanner, getActivePromo } from "@/lib/hero";
+import { HERO, getActiveBanner, getActiveInviteVideo, getActivePromo } from "@/lib/hero";
 
 // Recheck periodically so events drop off automatically once they've passed.
 export const revalidate = 3600;
@@ -60,6 +60,7 @@ export default function HomePage() {
   );
   const banner = getActiveBanner();
   const promo = getActivePromo();
+  const invite = getActiveInviteVideo();
   return (
     <main>
       {/* Scrolling announcement ticker */}
@@ -89,6 +90,35 @@ export default function HomePage() {
               image
             );
           })()}
+        </section>
+      )}
+
+      {invite && (
+        <section className="border-b-2 border-gold bg-[#242222] px-6 py-8 text-white">
+          <div className="mx-auto flex max-w-[1100px] flex-col items-center gap-6 sm:flex-row sm:gap-10">
+            <video
+              controls
+              playsInline
+              preload="metadata"
+              poster={invite.poster}
+              className="aspect-[9/16] max-h-[70vh] w-[min(260px,70vw)] shrink-0 bg-black shadow-lg"
+            >
+              <source src={invite.src} type="video/mp4" />
+            </video>
+            <div className="text-center sm:text-left">
+              <div className="font-work text-[11px] font-bold tracking-[0.2em] text-gold-light uppercase">
+                {invite.eyebrow}
+              </div>
+              <h2 className="mt-1 font-playfair text-[clamp(26px,4vw,40px)] leading-tight font-bold">{invite.title}</h2>
+              <p className="mt-2 font-work text-[15px] leading-snug text-white/85">{invite.detail}</p>
+              <Link
+                href={invite.href}
+                className="mt-5 inline-block bg-gold px-6 py-3 font-work text-[13px] font-bold tracking-[0.06em] text-white uppercase hover:bg-gold-light"
+              >
+                {invite.cta} →
+              </Link>
+            </div>
+          </div>
         </section>
       )}
 

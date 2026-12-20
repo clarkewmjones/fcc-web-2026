@@ -34,6 +34,31 @@ export function getActiveBanner() {
   return BANNER && isActive(BANNER.until) ? BANNER : null;
 }
 
+// Invitation video shown on the home page under the banner until the end of `until`, then it disappears.
+export const INVITE_VIDEO: {
+  until: string;
+  src: string;
+  poster: string;
+  eyebrow: string;
+  title: string;
+  detail: string;
+  href: string;
+  cta: string;
+} | null = {
+  until: "2026-12-20",
+  src: "/videos/2026-12-20-candlelight-invitation.mp4",
+  poster: "/videos/2026-12-20-candlelight-invitation.jpg",
+  eyebrow: "You are invited",
+  title: "Community Candlelight Christmas Concert",
+  detail: "Sunday, December 20 \u00b7 6:00 PM \u00b7 Free admission \u00b7 2969 N Lindbergh Blvd, St. Ann",
+  href: "/christmas-concert",
+  cta: "Details & directions",
+};
+
+export function getActiveInviteVideo() {
+  return INVITE_VIDEO && isActive(INVITE_VIDEO.until) ? INVITE_VIDEO : null;
+}
+
 // Slim promo strip shown above the hero until the end of `until`, linking to a details page.
 export const PROMO: {
   until: string;
