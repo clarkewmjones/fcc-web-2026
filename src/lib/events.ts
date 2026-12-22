@@ -207,6 +207,16 @@ export const ALL_EVENTS: ChurchEvent[] = [
   {
     year: 2026,
     month: 12,
+    day: 27,
+    dayEnd: null,
+    title: "Last Sunday of 2026",
+    desc: "Hear Evangelist Andrew Durst.",
+    time: "Sunday · 11:00 AM",
+    tag: "GUEST SPEAKER",
+  },
+  {
+    year: 2026,
+    month: 12,
     day: 31,
     dayEnd: null,
     title: "New Year's Eve Watchnight Service",
