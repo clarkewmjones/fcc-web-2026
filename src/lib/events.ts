@@ -204,18 +204,38 @@ export const ALL_EVENTS: ChurchEvent[] = [
     time: "Sunday · All Services",
     tag: "CHRISTMAS",
   },
+  {
+    year: 2026,
+    month: 12,
+    day: 31,
+    dayEnd: null,
+    title: "New Year's Eve Watchnight Service",
+    desc: "Pray in the New Year.",
+    time: "Thursday · 11:00 PM",
+    tag: "WATCHNIGHT",
+  },
+  {
+    year: 2027,
+    month: 1,
+    day: 3,
+    dayEnd: null,
+    title: "First Sunday of 2027",
+    desc: "Start the new year out right!",
+    time: "Sunday · All Services",
+    tag: "NEW YEAR",
+  },
 ];
 
 // Returns events that haven't finished yet, so the events page
 // automatically drops past events without needing a manual edit.
 export function getUpcomingEvents(events: ChurchEvent[] = ALL_EVENTS): ChurchEvent[] {
-  const today = new Date();
-  today.setHours(0, 0, 0, 0);
+  // Compare by the St. Louis date: the server runs on UTC, which would drop
+  // evening events at 6 PM Central on the day they happen.
+  const today = new Date().toLocaleDateString("en-CA", { timeZone: "America/Chicago" });
+  const pad = (n: number) => String(n).padStart(2, "0");
 
   return events.filter((event) => {
     const endDay = event.dayEnd ?? event.day;
-    const eventEnd = new Date(event.year, event.month - 1, endDay);
-    eventEnd.setHours(23, 59, 59, 999);
-    return eventEnd >= today;
+    return `${event.year}-${pad(event.month)}-${pad(endDay)}` >= today;
   });
 }

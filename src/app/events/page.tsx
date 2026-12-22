@@ -30,8 +30,8 @@ export default function EventsPage() {
   const upcomingEvents = getUpcomingEvents();
 
   // Show the current month and the following month, rolling over the year in December.
-  const now = new Date();
-  const first = { year: now.getFullYear(), month: now.getMonth() + 1 };
+  const [year, month] = new Date().toLocaleDateString("en-CA", { timeZone: "America/Chicago" }).split("-").map(Number);
+  const first = { year, month };
   const second =
     first.month === 12 ? { year: first.year + 1, month: 1 } : { year: first.year, month: first.month + 1 };
   const monthsHeading =
