@@ -234,6 +234,16 @@ export const ALL_EVENTS: ChurchEvent[] = [
     time: "Sunday · All Services",
     tag: "NEW YEAR",
   },
+  {
+    year: 2027,
+    month: 1,
+    day: 24,
+    dayEnd: null,
+    title: "Sanctity of Human Life Sunday",
+    desc: "Jesus said, \"I am come that ye may have life.\"",
+    time: "Sunday · All Services",
+    tag: "SANCTITY OF LIFE",
+  },
 ];
 
 // Returns events that haven't finished yet, so the events page
